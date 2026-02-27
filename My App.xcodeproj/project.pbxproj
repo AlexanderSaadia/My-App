@@ -6,17 +6,18 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		7322DDE02F51FD9700EE5345 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 7322DDDC2F51FD9700EE5345 /* Assets.xcassets */; };
+		7322DDE12F51FD9700EE5345 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7322DDDD2F51FD9700EE5345 /* ContentView.swift */; };
+		7322DDE22F51FD9700EE5345 /* My_AppApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7322DDDE2F51FD9700EE5345 /* My_AppApp.swift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		7322DDCE2F51FD3E00EE5345 /* My App.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "My App.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		7322DDDC2F51FD9700EE5345 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		7322DDDD2F51FD9700EE5345 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		7322DDDE2F51FD9700EE5345 /* My_AppApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = My_AppApp.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
-
-/* Begin PBXFileSystemSynchronizedRootGroup section */
-		7322DDD02F51FD3E00EE5345 /* My App */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = "My App";
-			sourceTree = "<group>";
-		};
-/* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		7322DDCB2F51FD3E00EE5345 /* Frameworks */ = {
@@ -32,7 +33,7 @@
 		7322DDC52F51FD3E00EE5345 = {
 			isa = PBXGroup;
 			children = (
-				7322DDD02F51FD3E00EE5345 /* My App */,
+				7322DDDF2F51FD9700EE5345 /* My App */,
 				7322DDCF2F51FD3E00EE5345 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -43,6 +44,24 @@
 				7322DDCE2F51FD3E00EE5345 /* My App.app */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		7322DDDF2F51FD9700EE5345 /* My App */ = {
+			isa = PBXGroup;
+			children = (
+				7322DDDE2F51FD9700EE5345 /* My_AppApp.swift */,
+				7322DDDC2F51FD9700EE5345 /* Assets.xcassets */,
+				7322DDE32F51FD9D00EE5345 /* Views */,
+			);
+			path = "My App";
+			sourceTree = "<group>";
+		};
+		7322DDE32F51FD9D00EE5345 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				7322DDDD2F51FD9700EE5345 /* ContentView.swift */,
+			);
+			path = Views;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -59,9 +78,6 @@
 			buildRules = (
 			);
 			dependencies = (
-			);
-			fileSystemSynchronizedGroups = (
-				7322DDD02F51FD3E00EE5345 /* My App */,
 			);
 			name = "My App";
 			packageProductDependencies = (
@@ -109,6 +125,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				7322DDE02F51FD9700EE5345 /* Assets.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -119,6 +136,8 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				7322DDE12F51FD9700EE5345 /* ContentView.swift in Sources */,
+				7322DDE22F51FD9700EE5345 /* My_AppApp.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
